@@ -12,7 +12,7 @@ Este projeto é um visualizador interativo para apresentações de DJ, desenvolv
 | `cena1.py`   | Cena de partículas geométricas (círculos, quadrados, triângulos) que crescem, rotacionam e mudam de cor.                        |
 | `cena2.py`   | Cena psicodélica com anéis concêntricos e raios coloridos, efeitos de glitch, RGB split e auto-modulação animada.               |
 | `cena3.py`   | Starfield 3D: campo de estrelas com profundidade, rastro, movimento do centro via WASD e ajuste de velocidade/fade.             |
-| `cena4.py`   | Texto "DOPE" em faixas horizontais, com rotação, animação de deslocamento, strobe sincronizado com BPM e modo psicodélico.      |
+| `cena4.py`   | Texto "Duckz" em faixas horizontais, com rotação, animação de deslocamento, strobe sincronizado com BPM e modo psicodélico.      |
 | `cena5.py`   | Texto circular 3D ("EPOD.") com rotação, pulsação global, efeitos de cor psicodélica e strobe.                                  |
 | `utils.py`   | Funções utilitárias: rotação de pontos, conversão HSV→RGB, desenho de formas, geração de objetos e efeitos visuais (glitch etc).|
 
@@ -24,8 +24,8 @@ Este projeto é um visualizador interativo para apresentações de DJ, desenvolv
   - **Cena 1:** Geometria animada – círculos, quadrados e triângulos que crescem, rotacionam e mudam de cor.
   - **Cena 2:** Psicodelia fractal – anéis e raios coloridos, efeitos de glitch, RGB split e auto-modulação.
   - **Cena 3:** Starfield 3D – estrelas em perspectiva, rastro com fade, controle de velocidade, quantidade e centro móvel.
-  - **Cena 4:** Texto em faixas – texto "DOPE" repetido, rotação, animação de faixas, strobe sincronizado e modo psicodélico.
-  - **Cena 5:** Texto circular 3D – texto "DOPE." em círculo, rotação, pulsação, efeitos de cor e strobe.
+  - **Cena 4:** Texto em faixas – texto "Duckz" repetido, rotação, animação de faixas, strobe sincronizado e modo psicodélico.
+  - **Cena 5:** Texto circular 3D – texto "Duckz." em círculo, rotação, pulsação, efeitos de cor e strobe.
 
 - **Efeitos visuais avançados**:
   - Glitch em fatias e RGB split (Cena 2)
